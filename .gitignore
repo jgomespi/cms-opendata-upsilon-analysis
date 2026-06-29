@@ -1,0 +1,24 @@
+# ROOT / compiled outputs
+*.root
+*.pcm
+*.so
+*.d
+*.o
+gen
+
+# Logs and generated text outputs
+*.log
+acept.txt
+
+# Generated outputs
+results/generated/
+generation/output/
+
+# Python/Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+__MACOSX/
